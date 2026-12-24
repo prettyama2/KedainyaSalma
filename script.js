@@ -1,7 +1,7 @@
 // ===== PENGATURAN TOKO (boleh diedit) =====
 const CONFIG = {
   whatsapp: "62895622903587", // awali 62, tanpa + atau spasi
-  qris: "assets/qris.svg",
+  qris: "assets/qris.jpg",
   ewallet: { "GoPay / ShopeePay": "0895622903587", "DANA": "0895618345140" },
   pinAdmin: "ganti-pin-ini",
   biayaSellerYoutube: 6000
@@ -35,25 +35,26 @@ P("wattpad","Wattpad","Baca cerita.",{"SHARING":{[B1]:15000}})
 
 const LOGO={
   netflix:{url:"https://cdn.simpleicons.org/netflix/E50914",icon:"🎬"},
-  canva:{url:"https://cdn.simpleicons.org/canva/00C4CC",icon:"🎨"},
+  canva:{url:"assets/canva.png",icon:"🎨"},
   youtube:{url:"https://cdn.simpleicons.org/youtube/FF0000",icon:"▶️"},
-  capcut:{url:"https://cdn.simpleicons.org/capcut/000000",icon:"✂️"},
-  prime:{url:"https://cdn.simpleicons.org/primevideo/00A8E1",icon:"🎬"},
-  viu:{url:"https://cdn.simpleicons.org/viu/F5C518",icon:"📺"},
-  disney:{url:"https://cdn.simpleicons.org/disneyplus/113CCF",icon:"✨"},
-  loklok:{url:"",icon:"🎞️"},
+  capcut:{url:"assets/capcut.png",icon:"✂️"},
+  prime:{url:"assets/prime-video.png",icon:"🎬"},
+  viu:{url:"assets/Viu.jpg",icon:"📺"},
+  disney:{url:"assets/disney.jpeg",icon:"✨"},
+  loklok:{url:"assets/loklok.png",icon:"🎞️"},
   spotify:{url:"https://cdn.simpleicons.org/spotify/1DB954",icon:"🎵"},
-  wetv:{url:"",icon:"📺"},
-  iqiyi:{url:"https://cdn.simpleicons.org/iqiyi/00CC66",icon:"🎬"},
-  vidio:{url:"",icon:"📺"},
-  gpt:{url:"https://cdn.simpleicons.org/openai/412991",icon:"🤖"},
-  ms365:{url:"https://cdn.simpleicons.org/microsoft365/D83B01",icon:"💻"},
+  wetv:{url:"assets/wetv.jpg",icon:"📺"},
+  iqiyi:{url:"assets/iqiyi.jpg",icon:"🎬"},
+  vidio:{url:"assets/vidio.png",icon:"📺"},
+  gpt:{url:"assets/gpt.jpg",icon:"🤖"},
+  ms365:{url:"assets/ms365.jpeg",icon:"💻"},
   bstation:{url:"https://cdn.simpleicons.org/bilibili/00A4DB",icon:"🎞️"},
   picsart:{url:"https://cdn.simpleicons.org/picsart/000000",icon:"🎨"},
   youku:{url:"",icon:"🎬"},
   duolingo:{url:"https://cdn.simpleicons.org/duolingo/58CC02",icon:"🦉"},
   wattpad:{url:"https://cdn.simpleicons.org/wattpad/FF500A",icon:"📖"}
 };
+
 const AWAL={mode:"auto",promo:"",products:{},
 faq:[["Bagaimana cara memesan?","Pilih produk, plan, dan durasi, isi data, lalu buat pesanan."],["Bagaimana cara membayar?","Pilih QRIS, GoPay/ShopeePay, atau DANA, lalu konfirmasi ke WhatsApp. Pembayaran dicek manual oleh admin."],["Berapa lama pesanan diproses?","[Isi estimasi waktu proses]"],["Bagaimana menghubungi admin?","Tekan tombol Hubungi Admin (09.00–22.00 WIB)."],["Bagaimana ketentuan garansi?","Wajib mengirim screenshot login saat pemesanan. Klaim diproses maksimal 3 × 24 jam. [Tambahkan ketentuan lain]"]],
 testi:[["[Inisial]","[Contoh: isi dengan testimoni asli customer]",""]]};
