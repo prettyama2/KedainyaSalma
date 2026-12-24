@@ -32,6 +32,28 @@ P("youku","Youku","Drama dan hiburan Asia.",{"SHARING":{[B1]:15000}}),
 P("duolingo","Duolingo","Belajar bahasa.",{"FAMPLAN":{[B1]:20000}}),
 P("wattpad","Wattpad","Baca cerita.",{"SHARING":{[B1]:15000}})
 ];
+
+const LOGO={
+  netflix:{url:"https://cdn.simpleicons.org/netflix/E50914",icon:"🎬"},
+  canva:{url:"https://cdn.simpleicons.org/canva/00C4CC",icon:"🎨"},
+  youtube:{url:"https://cdn.simpleicons.org/youtube/FF0000",icon:"▶️"},
+  capcut:{url:"https://cdn.simpleicons.org/capcut/000000",icon:"✂️"},
+  prime:{url:"https://cdn.simpleicons.org/primevideo/00A8E1",icon:"🎬"},
+  viu:{url:"https://cdn.simpleicons.org/viu/F5C518",icon:"📺"},
+  disney:{url:"https://cdn.simpleicons.org/disneyplus/113CCF",icon:"✨"},
+  loklok:{url:"",icon:"🎞️"},
+  spotify:{url:"https://cdn.simpleicons.org/spotify/1DB954",icon:"🎵"},
+  wetv:{url:"",icon:"📺"},
+  iqiyi:{url:"https://cdn.simpleicons.org/iqiyi/00CC66",icon:"🎬"},
+  vidio:{url:"",icon:"📺"},
+  gpt:{url:"https://cdn.simpleicons.org/openai/412991",icon:"🤖"},
+  ms365:{url:"https://cdn.simpleicons.org/microsoft365/D83B01",icon:"💻"},
+  bstation:{url:"https://cdn.simpleicons.org/bilibili/00A4DB",icon:"🎞️"},
+  picsart:{url:"https://cdn.simpleicons.org/picsart/000000",icon:"🎨"},
+  youku:{url:"",icon:"🎬"},
+  duolingo:{url:"https://cdn.simpleicons.org/duolingo/58CC02",icon:"🦉"},
+  wattpad:{url:"https://cdn.simpleicons.org/wattpad/FF500A",icon:"📖"}
+};
 const AWAL={mode:"auto",promo:"",products:{},
 faq:[["Bagaimana cara memesan?","Pilih produk, plan, dan durasi, isi data, lalu buat pesanan."],["Bagaimana cara membayar?","Pilih QRIS, GoPay/ShopeePay, atau DANA, lalu konfirmasi ke WhatsApp. Pembayaran dicek manual oleh admin."],["Berapa lama pesanan diproses?","[Isi estimasi waktu proses]"],["Bagaimana menghubungi admin?","Tekan tombol Hubungi Admin (09.00–22.00 WIB)."],["Bagaimana ketentuan garansi?","Wajib mengirim screenshot login saat pemesanan. Klaim diproses maksimal 3 × 24 jam. [Tambahkan ketentuan lain]"]],
 testi:[["[Inisial]","[Contoh: isi dengan testimoni asli customer]",""]]};
@@ -57,8 +79,34 @@ function status(){
 }
 function render(){
   const q=$("#cari").value.toLowerCase();
-  $("#grid").innerHTML=produk().filter(p=>p.name.toLowerCase().includes(q)).map(p=>`<button data-id="${p.id}"><b>${esc(p.name)}</b>mulai ${rp(Math.min(...Object.values(p.plans).flatMap(Object.values)))}</button>`).join("")||"<p>Aplikasi tidak ditemukan.</p>";
-  $("#testi").innerHTML=S.testi.map(([n,t,r])=>`<div><p>${esc(t)}</p><b>${esc(n)}</b> ${"★".repeat(Math.min(5,+r||0))}</div>`).join("")||"<p>Belum ada testimoni.</p>";
+  $("#grid").innerHTML = produk()
+  .filter(p => p.name.toLowerCase().includes(q))
+  .map(p => {
+    const logo = LOGO[p.id] || {url:"", icon:"📱"};
+    const harga = Math.min(...Object.values(p.plans).flatMap(Object.values));
+
+    return `
+      <button class="produk-card" data-id="${p.id}">
+        <div class="product-logo">
+          ${logo.url
+            ? `<img src="${logo.url}" alt="Logo ${esc(p.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false">`
+            : ""}
+          <span ${logo.url ? "hidden" : ""}>${logo.icon}</span>
+        </div>
+        <b>${esc(p.name)}</b>
+        <small>Mulai ${rp(harga)}</small>
+        <span class="lihat-produk">Lihat produk ✧</span>
+      </button>
+    `;
+  }).join("") || "<p>Aplikasi tidak ditemukan.</p>";
+  $("#testi").innerHTML = `
+  <div class="testi-link">
+    <p>Lihat pengalaman dan bukti transaksi customer Salma Store ♡</p>
+    <a class="btn" href="https://t.me/slmaarchive" target="_blank" rel="noopener">
+      Lihat Semua Testimoni ✧
+    </a>
+  </div>
+`;
   $("#faqList").innerHTML=S.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
   $("#promo").textContent=S.promo;
   $("#gApp").innerHTML='<option value="">Pilih aplikasi</option>'+opt(produk().map(p=>p.name));
