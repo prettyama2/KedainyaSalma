@@ -500,3 +500,26 @@ footer a {
     border-radius: 20px;
   }
 }
+
+/* HEADER BANNER */
+header.hero img.hero-banner {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 18px;
+  border: none;
+  margin: 0 auto 24px;
+}
+
+/* FOTO PROFIL BULAT */
+header.hero img.profile-round {
+  display: block;
+  width: 145px;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin: 0 auto 18px;
+}
