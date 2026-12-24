@@ -12,7 +12,7 @@ const H1="1 hari", H3="3 hari", H7="7 hari", B1="1 bulan";
 const JADWAL="Wajib atur jadwal login dengan admin. Login membutuhkan kode verifikasi; customer dan admin harus standby. Jangan login sebelum mendapat konfirmasi admin.";
 const P=(id,name,desc,plans,note="")=>({id,name,desc,plans,note});
 const PRODUK=[
-P("netflix","Netflix","Streaming film dan serial.",{"1U":{[H1]:7000,[H3]:14000,[H7]:18000,[B1]:40000},"2U":{[B1]:28000},"SEMPRIV":{[B1]:49000}}),
+P("netflix","Netflix","Streaming film dan serial.",{"1U":{[H1]:7000,[H3]:14000,[H7]:18000,[B1]:43000},"2U":{[B1]:28000},"SEMPRIV":{[B1]:49000}}),
 P("canva","Canva Designer","Aplikasi desain premium.",{"Canva Designer":{[H1]:2000,[H3]:4000,[H7]:5000,[B1]:10000,"2 bulan":12000,"3 bulan":15000,"4 bulan":18000}},"Wajib memasukkan email Canva."),
 P("youtube","YouTube","YouTube Premium.",{"FAMPLAN":{[B1]:12000,"2 bulan":20000},"INDPLAN":{[B1]:20000}},"Akun Seller tambah Rp6.000. Akun Customer: satu email maksimal 2 kali berlangganan Premium (kebijakan YouTube). Jika sudah 2 kali, wajib pakai email lain."),
 P("capcut","CapCut","Edit video premium.",{"SHARING":{[H7]:18000,[B1]:35000},"PRIVATE":{[H7]:26000,[B1]:48000}}),
