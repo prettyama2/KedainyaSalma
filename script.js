@@ -56,7 +56,7 @@ const LOGO={
 };
 
 const AWAL={mode:"auto",promo:"",products:{},
-faq:[["Bagaimana cara memesan?","Pilih produk, plan, dan durasi, isi data, lalu buat pesanan."],["Bagaimana cara membayar?","Pilih QRIS, GoPay/ShopeePay, atau DANA, lalu konfirmasi ke WhatsApp. Pembayaran dicek manual oleh admin."],["Bagaimana ketentuan garansi?","Wajib mengirim screenshot login saat pemesanan. Klaim diproses maksimal 3 × 24 jam. [Tambahkan ketentuan lain]"]],
+faq:[["Bagaimana cara memesan?","Pilih produk, plan, dan durasi, isi data, lalu buat pesanan."],["Bagaimana cara membayar?","Pilih QRIS, GoPay/ShopeePay, atau DANA, lalu konfirmasi ke WhatsApp. Pembayaran dicek manual oleh admin."],["Bagaimana ketentuan garansi?","Wajib mengirim screenshot login saat pemesanan. Klaim diproses maksimal 3 × 24 jam."]],
 testi:[["[Inisial]","[Contoh: isi dengan testimoni asli customer]",""]]};
 
 // ===== PROGRAM =====
