@@ -2,7 +2,7 @@
 const CONFIG = {
   whatsapp: "62895622903587", // awali 62, tanpa + atau spasi
   qris: "assets/qris.jpg",
-  ewallet: { "GoPay / ShopeePay": "0895622903587", "DANA": "0895618345140" },
+  ewallet: { "GoPay": "0895622903587", "DANA": "0895618345140" , "Spay": "0895622903587" },
   pinAdmin: "ganti-pin-ini",
   biayaSellerYoutube: 6000
 };
